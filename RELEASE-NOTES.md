@@ -2,6 +2,10 @@
 
 Sonic Frameworks Notifications lets apps show desktop notifications, sounds and alerts in SonicDE.
 
+## 6.33.0 (2026-12-29)
+
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
+
 ## 6.31.0.1 (2026-11-10)
 
 - Apps installed from Flatpak now recognize SonicDE and can take you straight to their notification settings.
